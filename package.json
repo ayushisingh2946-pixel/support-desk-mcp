@@ -1,0 +1,12 @@
+{
+  "name": "support-desk-mcp",
+  "version": "1.0.0",
+  "description": "AI Support Desk - plain Node.js backend exposed to AI agents as MCP tools via Graftcode Gateway (PS11)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/desk.test.js",
+    "start": "gg --runtime nodejs --modules ./index.js --types SupportDesk",
+    "seed": "node -e \"console.log(require('./index.js').SupportDesk.SeedDemoData())\""
+  },
+  "license": "MIT"
+}
